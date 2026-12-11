@@ -1,0 +1,19 @@
+# iibun の依存の宣言。skill は pip で入れる物ではなく、skills/ のフォルダを置いて使う。
+# スクリプトは Python の標準ライブラリだけで動く。形態素解析（SudachiPy）は任意で、
+# 入っていれば段 1 の照合に使い、無ければ文字列の照合で動く。
+#   任意の依存を入れる: pip install sudachipy sudachidict_core
+
+[project]
+name = "iibun"
+version = "1.0.0"
+description = "日本語の文章を、意味・数値・条件・書き手のトーンを変えずに読みやすく整える Agent Skill"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+morph = ["sudachipy", "sudachidict_core"]
+
+[tool.setuptools]
+packages = []

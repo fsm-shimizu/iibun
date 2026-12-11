@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 250" width="1080" height="250" role="img" aria-label="iibun — AI-Slopな日本語を読みやすく整えるAgent Skill">
+  <rect x="2" y="2" width="1076" height="246" rx="18" fill="#FAF7F2" stroke="#E4DDD2" stroke-width="2"/>
+
+  <!-- iibun character mark -->
+  <g transform="translate(168 125) scale(0.205) translate(-769 -532)">
+    <path d="M359.9 609.8 C359.9 362.7 543.3 153.9 769.4 153.9 C995.5 153.9 1179.3 362.7 1179.3 609.8 C1179.3 811.7 1026.4 899.5 769.4 899.5 C512.4 899.5 359.9 811.7 359.9 609.8 Z" fill="#FFFFFF" stroke="#1D2B43" stroke-width="44"/>
+    <g color="#1D2B43">
+      <line x1="999.2" y1="577.5" x2="1093" y2="677" stroke="#E5644B" stroke-width="58" stroke-linecap="butt"/>
+      <circle cx="1093" cy="677" r="29" fill="#E5644B"/>
+      <circle cx="580.5" cy="477.5" r="109.5" fill="none" stroke="currentColor" stroke-width="35"/>
+      <circle cx="896" cy="468" r="150.5" fill="none" stroke="currentColor" stroke-width="36"/>
+      <line x1="688" y1="468" x2="747" y2="468" stroke="currentColor" stroke-width="35"/>
+      <circle cx="600" cy="482.5" r="29" fill="currentColor"/>
+      <circle cx="889" cy="468" r="43" fill="currentColor"/>
+      <path d="M678.5 621.5 A42 42 0 0 0 754.5 621.5" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <g font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',sans-serif">
+    <text x="304" y="102" fill="#1D2B43" font-size="62" font-weight="700" letter-spacing="-1.5">iibun</text>
+    <text x="306" y="152" fill="#1D2B43" font-size="26" font-weight="600" letter-spacing="0.2">AI-Slopな日本語を読みやすく整えるAgent Skill</text>
+    <text x="306" y="192" fill="#5A6677" font-size="18" font-weight="500" letter-spacing="0.2">AIエージェント（CLI）対応 / Claude・ChatGPT向けSkillあり</text>
+  </g>
+</svg>

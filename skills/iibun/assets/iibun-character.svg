@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="295 64 945 945" width="945" height="945" role="img" aria-label="iibun">
+  <title>iibun</title>
+  <path d="M359.9 609.8 C359.9 362.7 543.3 153.9 769.4 153.9 C995.5 153.9 1179.3 362.7 1179.3 609.8 C1179.3 811.7 1026.4 899.5 769.4 899.5 C512.4 899.5 359.9 811.7 359.9 609.8 Z" fill="#FFFFFF" stroke="#1D2B43" stroke-width="42"/>
+  <g color="#1D2B43"><g id="iibun-face">
+  <line x1="999.2" y1="577.5" x2="1093" y2="677" stroke="#E5644B" stroke-width="56" stroke-linecap="butt"/>
+  <circle cx="1093" cy="677" r="28" fill="#E5644B"/>
+  <circle cx="580.5" cy="477.5" r="109.5" fill="none" stroke="currentColor" stroke-width="34"/>
+  <circle cx="896" cy="468" r="150.5" fill="none" stroke="currentColor" stroke-width="35"/>
+  <line x1="688" y1="468" x2="747" y2="468" stroke="currentColor" stroke-width="34"/>
+  <circle cx="600" cy="482.5" r="28" fill="currentColor"/>
+  <circle cx="889" cy="468" r="42" fill="currentColor"/>
+  <path d="M678.5 621.5 A42 42 0 0 0 754.5 621.5" fill="none" stroke="currentColor" stroke-width="29" stroke-linecap="round"/>
+</g></g>
+</svg>
